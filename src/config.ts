@@ -4,7 +4,7 @@ export const STORE_NAME = "Bhavana Beauty store";
 export const STORE_TAGLINE =
   "Salon-grade hair & body care, hand-picked and delivered with love.";
 export const CONTACT_PHONE = "650-252-0327";
-export const CONTACT_EMAIL = "bhanvabhanushali@gmail.com";
+export const CONTACT_EMAIL = "bhanvabhanushali84@gmail.com";
 
 // Retail markup applied to the wholesale base price.
 export const MARKUP = 1.6;

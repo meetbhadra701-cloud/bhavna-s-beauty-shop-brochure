@@ -42,7 +42,7 @@ Everything is in `src/config.ts`:
 ```ts
 export const STORE_NAME = "Bhavana Beauty store";
 export const CONTACT_PHONE = "650-252-0327";
-export const CONTACT_EMAIL = "bhanvabhanushali@gmail.com";
+export const CONTACT_EMAIL = "bhanvabhanushali84@gmail.com";
 export const MARKUP = 1.75;
 ```
 
