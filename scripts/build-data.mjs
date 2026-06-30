@@ -119,6 +119,7 @@ const BRANDS = [
   ["amika", "amika.csv"],
   ["Matrix", "matrix.csv"],
   ["Olaplex", "olaplex.csv"],
+  ["Biolage", "biolage.csv"],
   ["Hempz", "hempz.csv"],
 ];
 

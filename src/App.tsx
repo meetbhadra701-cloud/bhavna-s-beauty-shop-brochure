@@ -14,7 +14,7 @@ import { CheckoutModal } from "./components/CheckoutModal";
 import { Footer } from "./components/Footer";
 
 const PRODUCTS = productsData as unknown as Product[];
-const BRAND_ORDER = ["Redken", "Pureology", "amika", "Matrix", "Olaplex", "Hempz"];
+const BRAND_ORDER = ["Redken", "Pureology", "amika", "Matrix", "Olaplex", "Biolage", "Hempz"];
 const CATEGORY_ORDER = [
   "Shampoo",
   "Conditioner",

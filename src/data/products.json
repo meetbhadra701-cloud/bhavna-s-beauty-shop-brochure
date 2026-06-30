@@ -5087,6 +5087,1251 @@
     ]
   },
   {
+    "id": "biolage-professional-hair-spa-all-in-one-multi-benefit-spray",
+    "brand": "Biolage",
+    "category": "Spray",
+    "normCategory": "Spray",
+    "name": "Biolage All-In-One Multi-Benefit Spray",
+    "description": "All-In-One Multi-Benefit Spray for All Hair Types is a lightweight, fast-absorbing leave-in spray that serves as the ultimate primer for all hair types. Infused with a nourishing concentrate of pressed coconut oil, this versatile spray provides heat protection, enhances shine, softness, and smoothness, while also controlling frizz, static, and flyaways. It effectively seals split ends and offers 14 times more conditioning, smoother hair, and better detangling compared to non-conditioning shampoo*. This vegan formula is free from parabens, mineral oil, and colorants, and is packaged in a bottle made with 94% recycled plastic. *All-In-One Multi-Benefit Spray vs. non-conditioning shampoo.\"",
+    "image": "/images/biolage-professional-hair-spa-all-in-one-multi-benefit-spray.jpg",
+    "variants": [
+      {
+        "size": "1 oz.",
+        "basePrice": 4.1,
+        "listPrice": 6.56,
+        "available": true
+      },
+      {
+        "size": "13.5 oz.",
+        "basePrice": 19.48,
+        "listPrice": 31.17,
+        "available": true
+      },
+      {
+        "size": "8.5 oz.",
+        "basePrice": 13.84,
+        "listPrice": 22.14,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-full-rescue-anti-hair-fall-conditioner",
+    "brand": "Biolage",
+    "category": "Conditioner",
+    "normCategory": "Conditioner",
+    "name": "Biolage Full Rescue Anti-Hair Fall Conditioner",
+    "description": "Full Rescue Anti-Hair Fall Conditioner for Thin Hair is a lightweight, lotion-like formula designed to deliver instant density and supreme strength to weak, fine strands. Infused with a fortifying concentrate of steam-distilled rosemary oil and triple-purified niacinamide, this conditioner provides the perfect balance of strand resilience and density while adding weightless hydration and softness. It conditions and detangles hair, creating a fuller appearance and reinforcing healthy-looking hair as it grows. This vegan formula, free from parabens, mineral oil, and colorants, offers +74% resistance to hair fall due to breakage from brushing when used with Full Rescue Shampoo and Serum compared to a non-conditioning shampoo.",
+    "image": "/images/biolage-professional-hair-spa-full-rescue-anti-hair-fall-conditioner.jpg",
+    "variants": [
+      {
+        "size": "1 ltr.",
+        "basePrice": 28.7,
+        "salePriceAtSource": 22.96,
+        "listPrice": 45.92,
+        "available": true
+      },
+      {
+        "size": "8 oz.",
+        "basePrice": 15.38,
+        "listPrice": 24.61,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-all-in-one-multi-benefit-oil",
+    "brand": "Biolage",
+    "category": "Serum / Oil",
+    "normCategory": "Serum & Oil",
+    "name": "Biolage All-In-One Multi-Benefit Styling Oil",
+    "description": "The All-In-One Multi-Benefit Styling Oil by Biolage is a versatile, mineral-free oil designed to enhance the manageability and overall health of all hair types. Infused with a nourishing concentrate of filtered moringa oil, this lightweight formula provides weightless hydration and detangles strands, reducing the appearance of frizz, flyaways, and split ends. It can be used as a pre-shampoo, leave-in, or overnight treatment, offering instant results and priming hair for styling. This vegan formula, free from mineral oil and colorants, is packaged in a bottle made with 98% recycled plastic, reflecting Biolage's commitment to sustainability and cruelty-free practices.",
+    "image": "/images/biolage-professional-hair-spa-all-in-one-multi-benefit-oil.jpg",
+    "variants": [
+      {
+        "size": "3.4 oz.",
+        "basePrice": 14.86,
+        "listPrice": 23.78,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-color-last-shampoo-for-color-treated-hair",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Color Last Shampoo for Color-Treated Hair",
+    "description": "Color Last Shampoo for Color-Treated Hair is a gentle, low-pH formula designed to cleanse color-treated hair while preserving color depth, tone, and shine. Infused with a color care concentrate of soybean oil and stearic acid, it delivers essential nourishment and protection to maintain lasting color and high shine. This shampoo helps prevent color fade for up to 4 weeks*, provides 35% more shine after one use**, and leaves hair 13X smoother** and twice as strong** after just one application**. *Consumer test after application of Color Last Shampoo & Conditioner vs. non-conditioning shampoo. **Color Last Shampoo & Conditioner vs. non-conditioning shampoo",
+    "image": "/images/biolage-professional-hair-spa-color-last-shampoo-for-color-treated-hair.jpg",
+    "variants": [
+      {
+        "size": "1.7 oz.",
+        "basePrice": 3.33,
+        "listPrice": 5.33,
+        "available": true
+      },
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "16.9 (Refill)",
+        "basePrice": 12.3,
+        "listPrice": 19.68,
+        "available": true
+      },
+      {
+        "size": "1 gal.",
+        "basePrice": 47.15,
+        "listPrice": 75.44,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-ultra-hydra-source-conditioner",
+    "brand": "Biolage",
+    "category": "Conditioner",
+    "normCategory": "Conditioner",
+    "name": "Ultra Hydra Source Conditioner for Very Dry Hair",
+    "description": "Ultra Hydra Source Conditioner for Very Dry Hair is an intensely hydrating conditioning balm formulated with cold-pressed Cupuaçu Butter and filtered salicylic acid. It is designed to replenish and retain moisture in very dry, thick, or coarse hair, leaving it supremely soft, smooth, and manageable. This conditioner provides up to 72 hours of moisture and frizz control*, delivering 6X more moisture after just one use**. It is suitable for color-treated hair and is part of a vegan, cruelty-free, and eco-conscious formulation. *Consumer test after application of Ultra Hydra Source Shampoo, Conditioner & Leave-In Cream vs. non-conditioning shampoo. **Ultra Hydra Source Shampoo and Conditioner vs. non-conditioning shampoo",
+    "image": "/images/biolage-professional-hair-spa-ultra-hydra-source-conditioner.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-hydrasource-detangling-solution",
+    "brand": "Biolage",
+    "category": "Leave-In",
+    "normCategory": "Leave-In",
+    "name": "Hydra Source Detangling Solution for Dry Hair",
+    "description": "Hydra Source Detangling Solution for Dry Hair is a lightweight, liquid/lotion hybrid designed to provide instant detangling and weightless moisture. Infused with a hydrating concentrate of micro-filtered aloe vera and fermented hyaluronic acid, this solution offers the perfect balance of hydration and static control. It conditions and softens the hair, reduces frizz, and optimizes moisture balance, making it ideal for dry hair. With regular use, it provides 6x more hydration after one use* and makes hair immediately easier to detangle**, ensuring lasting relief from dryness and tangles. *Hydra Source Shampoo and Detangling Solution vs. non-conditioning shampoo **consumer test after application of Hydra Source Shampoo & Detangling Solution",
+    "image": "/images/biolage-hydrasource-detangling-solution.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-smooth-proof-conditioner",
+    "brand": "Biolage",
+    "category": "Conditioner",
+    "normCategory": "Conditioner",
+    "name": "Smooth Proof Conditioner for Frizzy Hair",
+    "description": "Smooth Proof Conditioner for Frizzy Hair is a rich, creamy conditioner specifically designed to nourish and smooth naturally frizz-prone hair without weighing it down. Infused with a micro-dosed concentrate of camellia oil and glycerin, this formula instantly detangles and provides immediate frizz control. By forming a protective layer against environmental aggressors like humidity, it defends the hair, leaving strands more manageable, smoother, and hydrated. Enjoy perfectly smooth hair with this vegan, paraben-free, and silicone-free conditioner, which comes in a tube made with 73% recycled plastic.",
+    "image": "/images/biolage-professional-hair-spa-smooth-proof-conditioner.jpg",
+    "variants": [
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      },
+      {
+        "size": "8 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-volume-boost-conditioner-for-fine-hair",
+    "brand": "Biolage",
+    "category": "Conditioner",
+    "normCategory": "Conditioner",
+    "name": "Volume Boost Conditioner for Fine Hair",
+    "description": "Volume Boost Conditioner for Fine Hair is a lightweight, micro-dosed formula enriched with a concentrate of soy protein and polymers. This conditioner weightlessly moisturizes and detangles fine hair while infusing it with volume and lift, maintaining natural softness and shine. It provides immediate lift and volume from root to tip, making it an ideal choice for those seeking to boost their hair's body without weighing it down. The vegan formula is free from parabens, mineral oil, and colorants, and is packaged in a bottle and cap made from 100% recycled plastic. Suitable for color-treated hair, this conditioner offers a sustainable and cruelty-free solution for achieving fuller, more manageable hair.",
+    "image": "/images/biolage-professional-hair-spa-volume-boost-conditioner-for-fine-hair.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-hydra-source-shampoo",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Hydra Source Shampoo for Dry Hair",
+    "description": "Hydra Source Shampoo for Dry Hair is a specially formulated shampoo designed to deliver intense hydration to dry, dull hair. Infused with a potent concentrate of micro-filtered aloe vera and fermented hyaluronic acid, this shampoo provides 6x more hydration, leaving your hair soft, touchable, and beautifully shiny. It gently cleanses while restoring moisture balance, adding shine, and softness, with 6x more hydration after just one use*. This vegan formula is free from parabens, mineral oil, silicones, and colorants, and comes in a bottle made with 100% recycled plastic. Suitable for color-treated hair, Hydra Source Shampoo protects your hair from future damage while providing a luxurious, quenched feel. *When using Hydra Source Shampoo, Conditioning Balm, and Daily Leave-In Tonic vs. a non-conditioning shampoo.",
+    "image": "/images/biolage-professional-hair-spa-hydra-source-shampoo.jpg",
+    "variants": [
+      {
+        "size": "1.7 oz.",
+        "basePrice": 3.33,
+        "salePriceAtSource": 1.66,
+        "listPrice": 5.33,
+        "available": true
+      },
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "16.9 (Refill)",
+        "basePrice": 12.3,
+        "listPrice": 19.68,
+        "available": true
+      },
+      {
+        "size": "1 gal.",
+        "basePrice": 47.15,
+        "listPrice": 75.44,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-scalp-sync-anti-dandruff-shampoo",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Scalp Sync Anti-Dandruff Shampoo",
+    "description": "Scalp Sync Anti-Dandruff Shampoo is a specialized shampoo infused and micro-dosed with zinc pyrithione to help eliminate dandruff symptoms, including itching, irritation, redness, scaling, and flaking. It is designed to control the appearance of visible flakes and relieve irritation while nourishing the scalp and hair. Infused with a fermented tea blend and filtered glycolic acid, this shampoo provides calming hydration and balance from scalp to strands, leaving the scalp feeling balanced and fresh for up to 72 hours*. *Consumer test after application of Purifying Scalp Concentrate, Anti-Dandruff Shampoo, and Universal Conditioner.",
+    "image": "/images/biolage-professional-hair-spa-scalp-sync-anti-dandruff-shampoo.jpg",
+    "variants": [
+      {
+        "size": "1.7 oz.",
+        "basePrice": 3.33,
+        "listPrice": 5.33,
+        "available": true
+      },
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-bodifying-mousse",
+    "brand": "Biolage",
+    "category": "Styling",
+    "normCategory": "Styling",
+    "name": "Bodifying Mousse",
+    "description": "Bodifying Mousse is a lightweight, whipped formula designed to enhance volume and lift while providing light hold and shape retention, suitable for all hair types including color-treated hair.",
+    "image": "/images/biolage-bodifying-mousse.jpg",
+    "variants": [
+      {
+        "size": "11.3 oz.",
+        "basePrice": 14.35,
+        "listPrice": 22.96,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-smooth-proof-shampoo",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Smooth Proof Shampoo for Frizzy Hair",
+    "description": "Smooth Proof Shampoo by Biolage is a specially formulated shampoo designed to gently cleanse and instantly nourish hair that is prone to frizz. Micro-dosed with a concentrate of camellia oil and glycerin, this shampoo provides the perfect amount of nourishment and smoothness, taming unruly hair and preventing frizz by creating a protective layer around each strand. It leaves hair looking and feeling smooth, sleek, and more manageable without weighing it down. The vegan formula is free from parabens, mineral oil, and colorants, and the bottle and cap are made with 100% recycled plastic. Suitable for color-treated hair, this shampoo offers immediate frizz control and is recommended for those with naturally frizzy hair.",
+    "image": "/images/biolage-professional-hair-spa-smooth-proof-shampoo.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-ultra-hydra-source-leave-in-cream",
+    "brand": "Biolage",
+    "category": "Leave-In",
+    "normCategory": "Leave-In",
+    "name": "Ultra Hydra Source Leave-In Cream for Very Dry Hair",
+    "description": "Ultra Hydra Source Leave-In Cream is a deeply hydrating treatment specifically designed for very dry hair, including thick and curly textures. Infused and micro-dosed with a moisturizing concentrate of cold-pressed Cupuaçu butter and filtered salicylic acid, this leave-in cream replenishes hair with intense hydration, enhancing manageability and shape retention. It provides 72 hours of moisture and frizz control*, leaving hair feeling silky-smooth and touchably soft without weighing it down. *Consumer test after application of Ultra Hydra Source Shampoo, Conditioner & Leave-In Cream.",
+    "image": "/images/biolage-professional-hair-spa-ultra-hydra-source-leave-in-cream.jpg",
+    "variants": [
+      {
+        "size": "6.8 oz.",
+        "basePrice": 13.84,
+        "listPrice": 22.14,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-scalp-sync-universal-conditioner-for-all-scalp-types",
+    "brand": "Biolage",
+    "category": "Conditioner",
+    "normCategory": "Conditioner",
+    "name": "Scalp Sync Universal Conditioner for all Scalp Types",
+    "description": "Scalp Sync Universal Conditioner is a versatile, lightweight conditioner designed to nourish all hair types while promoting a healthy scalp. Micro-dosed with a concentrate of a fermented tea blend and filtered glycolic acid, this rich, creamy formula gently conditions from root to tip without weighing down hair. It can also be applied directly to the scalp as a treatment to hydrate dry areas, offering relief for up to 72 hours*. This vegan, cruelty-free conditioner is suitable for color-treated hair and comes in a tube made with 73% recycled plastic. *consumer test after application of Purifying Scalp Concentrate, Calming Shampoo and Universal Conditioner",
+    "image": "/images/biolage-professional-hair-spa-scalp-sync-universal-conditioner-for-all-scalp-types.jpg",
+    "variants": [
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      },
+      {
+        "size": "8 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-finishing-spritz",
+    "brand": "Biolage",
+    "category": "Spray",
+    "normCategory": "Spray",
+    "name": "Finishing Spritz Hairspray",
+    "description": "Finishing Spritz by Biolage is a non-aerosol hairspray designed to provide strong, long-lasting hold without compromising the hair's natural movement. This quick-drying formula locks your style into place while offering up to 24 hours of frizz control*. Formulated without parabens, mineral oil, or colorants, this vegan product is suitable for all hair types, including color-treated hair. The eco-conscious packaging is made with 94% recycled plastic, excluding the pump and cap. *Finishing Spritz vs. non-conditioning shampoo\"",
+    "image": "/images/biolage-professional-hair-spa-finishing-spritz.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 19.48,
+        "listPrice": 31.17,
+        "available": true
+      },
+      {
+        "size": "8.5 oz.",
+        "basePrice": 14.35,
+        "listPrice": 22.96,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-strength-recovery-shampoo-for-damaged-hair",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Strength Recovery Shampoo for Damaged Hair",
+    "description": "Strength Recovery Shampoo for Damaged Hair is a gentle, fortifying cleanser infused with a micro-dosed concentrate of olive squalane and vegan proteins. This shampoo is designed to reduce breakage and add strength to damaged strands while detangling and providing supreme softness and hydration. With regular use, it helps restore hair’s natural movement and softness, making it 3x stronger after just one use*. *Strength Recovery Shampoo and Conditioner vs. non-conditioning shampoo",
+    "image": "/images/biolage-professional-hair-spa-strength-recovery-shampoo-for-damaged-hair.jpg",
+    "variants": [
+      {
+        "size": "1.7 oz.",
+        "basePrice": 3.33,
+        "listPrice": 5.33,
+        "available": true
+      },
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 gal.",
+        "basePrice": 47.15,
+        "listPrice": 75.44,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-smooth-proof-shine-milk",
+    "brand": "Biolage",
+    "category": "Styling",
+    "normCategory": "Styling",
+    "name": "Smooth Proof Shine Milk",
+    "description": "\"\"\"Smooth Shine Milk for Smooth Hair is a lightweight styling mist designed to provide a flexible hold while smoothing and enhancing the hair's natural shine. Formulated to combat frizz and flyaways, this vegan and cruelty-free product offers a glossy finish without leaving a heavy product feel. It effectively makes hair up to 15 times smoother, increases shine by 68%, and reduces frizz by 81% for up to 24 hours*. This eco-friendly solution is packaged in a bottle made with 94% recycled plastic and is free from parabens, mineral oil, and colorants, making it suitable for all hair types, including color-treated hair. *Smoothing Shine Milk vs. non-conditioning shampoo\"\"\"",
+    "image": "/images/biolage-smooth-proof-shine-milk.jpg",
+    "variants": [
+      {
+        "size": "8.4 oz.",
+        "basePrice": 14.35,
+        "listPrice": 22.96,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-scalp-sync-clarifying-shampoo",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Scalp Sync Clarifying Shampoo",
+    "description": "A gentle clarifying shampoo that removes residue, buildup and excess oil & sebum.",
+    "image": "/images/biolage-scalp-sync-clarifying-shampoo.jpg",
+    "variants": [
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-volume-boost-shampoo-for-fine-hair",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Volume Boost Shampoo for Fine Hair",
+    "description": "Volume Boost Shampoo for Fine Hair is a gentle cleansing formula specifically designed to deliver long-lasting volume to fine strands. Infused with a micro-dosed concentrate of soy protein and polymers, this shampoo plumps fine hair without sacrificing its natural softness and shine. It effectively boosts volume from root to tip, creating the appearance and feel of fuller hair while retaining essential moisture. This vegan formula is free from parabens, mineral oil, silicone, and colorants, ensuring a gentle yet effective cleanse.",
+    "image": "/images/biolage-volume-boost-shampoo-for-fine-hair.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "salePriceAtSource": 6.66,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-ultra-hydrasource-leave-in-cream",
+    "brand": "Biolage",
+    "category": "Leave-In",
+    "normCategory": "Leave-In",
+    "name": "Ultra Hydra Source Leave-In Cream",
+    "description": "Biolage Ultra Hydra Source Leave-In Cream, infused with cupuaçu butter, is for very dry hair. Provides 72 hours of moisture & frizz control.",
+    "image": "/images/biolage-ultra-hydrasource-leave-in-cream.jpg",
+    "variants": [
+      {
+        "size": "6.7 oz.",
+        "basePrice": 13.33,
+        "salePriceAtSource": 4,
+        "listPrice": 21.33,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-color-last-purple-shampoo",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Color Last Purple Shampoo for Color-Treated Hair",
+    "description": "Biolage Color Last Purple Shampoo for Color-Treated Hair is a low-pH toning shampoo designed to gently cleanse and revitalize color-treated hair. nfused with violet pigments, this shampoo neutralizes brass and unwanted warm tones, enhancing the color’s dimension while preserving its depth. Its vegan formula, free from parabens and mineral oil, ensures a gentle yet effective cleanse, leaving blonde hair healthy and conditioned until the next salon visit.",
+    "image": "/images/biolage-professional-hair-spa-color-last-purple-shampoo.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-strength-recovery-conditioner",
+    "brand": "Biolage",
+    "category": "Conditioner",
+    "normCategory": "Conditioner",
+    "name": "Strength Recovery Conditioner for Damaged Hair",
+    "description": "Strength Recovery Conditioner for Damaged Hair is a nourishing conditioner designed to strengthen and hydrate hair in one step. Infused with a micro-dosed concentrate of olive squalane and vegan proteins, it locks in moisture and fortifies weak strands, providing softness, shine, and improved manageability. This protective formula helps prevent breakage, detangles hair, and restores its natural flexibility and smoothness. With regular use, hair becomes up to 3x stronger after just one application*. *When using the system of Strength Recovery Shampoo and Conditioner vs. a non-conditioning shampoo.\"",
+    "image": "/images/biolage-professional-hair-spa-strength-recovery-conditioner.jpg",
+    "variants": [
+      {
+        "size": "1.7 oz.",
+        "basePrice": 3.33,
+        "listPrice": 5.33,
+        "available": true
+      },
+      {
+        "size": "1 gal.",
+        "basePrice": 47.15,
+        "listPrice": 75.44,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      },
+      {
+        "size": "8 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-ultra-hydra-source-shampoo",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Ultra Hydra Source Shampoo for Very Dry Hair",
+    "description": "Ultra Hydra Source Shampoo for Very Dry Hair is a deeply moisturizing shampoo designed to replenish and revitalize extremely dry, thick, or coarse hair. Infused with a micro-dosed concentrate of cold-pressed cupuaçu butter and filtered salicylic acid, this shampoo gently cleanses while providing intense hydration. It effectively reduces buildup, allowing very dry hair to receive deep moisture, resulting in soft, supple, and manageable strands. This formula offers 72 hours of moisture and frizz control* after application of the shampoo, conditioner, and leave-in cream, and delivers 6x more moisture after just one use** when compared to a non-conditioning shampoo. With a vegan formula and eco-friendly packaging, it is free from parabens, mineral oil, silicone, and colorants, making it suitable for color-treated hair and approved by Cruelty Free International under the Leaping Bunny Programme. *Consumer test after application of Ultra Hydra Source Shampoo, Conditioner & Leave-In Cream **Ultra Hydra Source Shampoo and Conditioner vs. non-conditioning shampoo\"",
+    "image": "/images/biolage-professional-hair-spa-ultra-hydra-source-shampoo.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-hydra-source-conditioning-balm",
+    "brand": "Biolage",
+    "category": "Styling",
+    "normCategory": "Styling",
+    "name": "Hydra Source Conditioning Balm for Dry Hair",
+    "description": "Hydra Source Conditioning Balm for Dry Hair, is a unique, silicone-free conditioner designed to provide deep, lasting hydration without weighing down the hair. Infused and micro-dosed with a hydrating concentrate of micro-filtered aloe vera, this conditioning balm leaves even the finest hair with natural movement, suppleness, and silky-smooth, touchable softness. It effectively conditions, detangles, and adds softness while optimizing moisture balance, delivering 6x more hydration after one use when paired with Hydra Source Shampoo and Daily Leave-In Tonic*.",
+    "image": "/images/biolage-professional-hair-spa-hydra-source-conditioning-balm.jpg",
+    "variants": [
+      {
+        "size": "1.7 oz.",
+        "basePrice": 3.33,
+        "salePriceAtSource": 1.66,
+        "listPrice": 5.33,
+        "available": true
+      },
+      {
+        "size": "16.9 oz.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      },
+      {
+        "size": "37 oz.",
+        "basePrice": 26.65,
+        "listPrice": 42.64,
+        "available": true
+      },
+      {
+        "size": "8 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-gelee-styler",
+    "brand": "Biolage",
+    "category": "Styling",
+    "normCategory": "Styling",
+    "name": "Styling Gelée Hair Styling Gel",
+    "description": "Styling Gelée is a versatile, all-purpose gel that provides medium hold while taming flyaways and frizz. Ideal for any hair type, this lightweight formula smooths your strands without weighing them down or adding tackiness, maintaining body and volume while imparting a gorgeous shine. It offers control without the crunch, ensuring a smooth and polished finish. The vegan formula is free from parabens, mineral oil, silicone, and colorants, and is approved by Cruelty Free International under the Leaping Bunny Programme. The tube is made with 62% recycled plastic, excluding the cap.",
+    "image": "/images/biolage-professional-hair-spa-gelee-styler.jpg",
+    "variants": [
+      {
+        "size": "16.9 oz.",
+        "basePrice": 19.48,
+        "listPrice": 31.17,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.63,
+        "salePriceAtSource": 18.9,
+        "listPrice": 37.81,
+        "available": true
+      },
+      {
+        "size": "5.1 oz.",
+        "basePrice": 14.35,
+        "listPrice": 22.96,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-scalp-sync-clarifying-shampoo",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Scalp Sync Clarifying Shampoo for Oily Scalp",
+    "description": "\"Scalp Sync Clarifying Shampoo for Oily Scalp is a deep yet gentle cleansing shampoo specifically formulated to address the needs of an oily scalp. Micro-dosed with a concentrate of a fermented tea blend and filtered glycolic acid, this shampoo effectively removes up to 100% of residue, buildup, and excess sebum from the scalp. It helps balance scalp moisture levels, enhancing volume and lift for hair that feels softer, shinier, and revitalized. The scalp looks and feels purified for up to 48 hours after application when used as part of the Scalp Sync system*. *consumer test after application of Purifying Scalp Concentrate, Clarifying Shampoo, Universal Conditioner and Oil Balancing Serum.\"",
+    "image": "/images/biolage-professional-hair-spa-scalp-sync-clarifying-shampoo.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-scalp-sync-calming-shampoo",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Scalp Sync Calming Shampoo for Dry Sensitive Scalp",
+    "description": "Biolage Scalp Sync Calming Shampoo for Dry and Sensitive Scalp is a gentle cleansing solution designed to soothe and hydrate sensitive and dry scalps. Micro-dosed with a concentrate of fermented tea blend and filtered glycolic acid, this shampoo delivers harmonious scalp balance and weightless hydration. It effectively prevents dryness and tightness, offering a calming wash day experience. The scalp feels soothed with hydration for up to 72 hours*. This vegan formula is free from parabens, mineral oil, silicone, and colorants, and is suitable for all hair types, including color-treated hair. *Consumer test after application of Purifying Scalp Concentrate, Calming Shampoo and Universal Conditioner",
+    "image": "/images/biolage-professional-hair-spa-scalp-sync-calming-shampoo.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-hydra-source-daily-leave-in-tonic",
+    "brand": "Biolage",
+    "category": "Leave-In",
+    "normCategory": "Leave-In",
+    "name": "Hydra Source Daily Leave-In Tonic for Dry Hair",
+    "description": "Hydra Source Daily Leave-In Tonic for Dry Hair is a lightweight leave-in spray designed to deliver an added dose of moisture and manageability to even the finest strands. Infused with a hydrating concentrate of micro-filtered aloe vera and fermented hyaluronic acid, this tonic expertly detangles and tames flyaways, providing supreme softness and renewed shine. It offers 6x more hydration after one use* and an 85% reduction in frizz after one use**, making it an ideal choice for dry, dull, or rough hair. This vegan formula is free from parabens, mineral oil, and colorants, and comes in a bottle made with 94% recycled plastic. *Hydra Source Shampoo, Conditioning Balm and Daily Leave-In Tonic vs. non-conditioning shampoo **Hydra Source Daily Leave-In Tonic vs. non-conditioning shampoo\"",
+    "image": "/images/biolage-professional-hair-spa-hydra-source-daily-leave-in-tonic.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 19.48,
+        "listPrice": 31.17,
+        "available": true
+      },
+      {
+        "size": "8.5 oz.",
+        "basePrice": 13.84,
+        "listPrice": 22.14,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-hydra-source-blow-dry-shaping-lotion",
+    "brand": "Biolage",
+    "category": "Styling",
+    "normCategory": "Styling",
+    "name": "Hydra Source Blow Dry Shaping Lotion",
+    "description": "",
+    "image": "/images/biolage-hydra-source-blow-dry-shaping-lotion.jpg",
+    "variants": [
+      {
+        "size": "5.1 oz.",
+        "basePrice": 13.33,
+        "salePriceAtSource": 4,
+        "listPrice": 21.33,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-complete-control-hairspray",
+    "brand": "Biolage",
+    "category": "Spray",
+    "normCategory": "Spray",
+    "name": "Complete Control Hairspray",
+    "description": "Complete Control Hairspray by Biolage is a quick-drying, medium-hold hairspray designed to provide touchable control while maintaining the hair's natural movement. It offers a flexible hold without any stickiness, allowing for easy brushing out and restyling without residue or flaking. Suitable for all hair types, including color-treated hair, this hairspray delivers natural-looking body and volume with anti-frizz benefits. Its vegan formula is free from parabens and silicones, and Biolage is approved by Cruelty Free International under the Leaping Bunny Programme.",
+    "image": "/images/biolage-professional-hair-spa-complete-control-hairspray.jpg",
+    "variants": [
+      {
+        "size": "10 oz.",
+        "basePrice": 14.35,
+        "listPrice": 22.96,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-volume-boost-root-lift-spray",
+    "brand": "Biolage",
+    "category": "Spray",
+    "normCategory": "Spray",
+    "name": "Volume Boost Volumizing Spray for Fine Hair",
+    "description": "Volume Boost Volumizing Spray for Fine Hair is a root lift spray designed to add immediate and long-lasting volume to fine hair. Micro-dosed with a concentrate of soy protein and polymers, this spray boosts volume and lifts roots while maintaining natural movement. It is suitable for both short and long hair, providing touchable hold without stiffness. The vegan formula is infused with micro-filtered soy protein to retain moisture and prevent brittleness, ensuring that fine hair stays hydrated and soft. Additionally, the spray is free from parabens, mineral oil, silicone, and colorants, and the bottle is made with 94% recycled plastic, aligning with eco-conscious values. Use this spray after Volume Boost Shampoo and Conditioner for optimal results.",
+    "image": "/images/biolage-professional-hair-spa-volume-boost-root-lift-spray.jpg",
+    "variants": [
+      {
+        "size": "8.5 oz.",
+        "basePrice": 13.84,
+        "listPrice": 22.14,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-smooth-proof-serum-anti-frizz-concentrate",
+    "brand": "Biolage",
+    "category": "Serum / Oil",
+    "normCategory": "Serum & Oil",
+    "name": "Smooth Proof Serum for Frizzy Hair",
+    "description": "Smooth Proof Serum for Frizzy Hair is a specialized hair care product designed to provide the perfect amount of smoothness and shine to frizz-prone hair. Infused with a concentrate of camellia oil and glycerin, this serum acts as a protective layer against environmental aggressors like humidity, helping to control frizz for up to 24 hours. Its carefully calibrated formula leaves hair looking and feeling soft, sleek, and shiny, making it an ideal choice for those seeking to tame unruly strands. The vegan formula, free from parabens, mineral oil, silicones, and colorants, offers peace of mind while delivering up to 80% less frizz*. *Smooth Proof Serum vs. non-conditioning shampoo\"",
+    "image": "/images/biolage-professional-hair-spa-smooth-proof-serum-anti-frizz-concentrate.jpg",
+    "variants": [
+      {
+        "size": "3.4 oz.",
+        "basePrice": 14.86,
+        "listPrice": 23.78,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-bond-therapy-smoothing-leave-in-cream",
+    "brand": "Biolage",
+    "category": "Leave-In",
+    "normCategory": "Leave-In",
+    "name": "Bond Therapy Smoothing Leave-In Cream",
+    "description": "Biolage Bond Therapy Smoothing Leave-In Cream is a creamy leave-in treatment for overprocessed, damaged hair is infused with coconut oil and repairing agent citric acid to intensely condition and build bonds from the inside out.",
+    "image": "/images/biolage-bond-therapy-smoothing-leave-in-cream.jpg",
+    "variants": [
+      {
+        "size": "5.1 oz.",
+        "basePrice": 14.35,
+        "salePriceAtSource": 4.3,
+        "listPrice": 22.96,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-scalp-sync-oil-balancing-serum",
+    "brand": "Biolage",
+    "category": "Serum / Oil",
+    "normCategory": "Serum & Oil",
+    "name": "Scalp Sync Oil Balancing Serum",
+    "description": "A lightweight, leave-in serum that rebalances an oily scalp.",
+    "image": "/images/biolage-professional-hair-spa-scalp-sync-oil-balancing-serum.jpg",
+    "variants": [
+      {
+        "size": "1.6 oz.",
+        "basePrice": 13.33,
+        "salePriceAtSource": 4,
+        "listPrice": 21.33,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-cool-mint-shampoo",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Cool Mint Balancing Shampoo",
+    "description": "Biolage Cool Mint Shampoo for Oily Scalp is a balancing shampoo designed to cleanse excess oil from the scalp and hair. Formulated with a micro-dosed concentrate of mint and glycerin, it offers an instant cooling sensation upon application, refreshing and awakening the scalp This shampoo is carefully calibrated to provide thorough cleansing without stripping or irritating the scalp, making it suitable for all hair types, including color-treated hair. Its vegan formula, free from parabens, mineral oil, silicones, and colorants, ensures a gentle yet effective cleansing experience, leaving the scalp balanced and refreshed.",
+    "image": "/images/biolage-professional-hair-spa-cool-mint-shampoo.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-freeze-fix-spray",
+    "brand": "Biolage",
+    "category": "Spray",
+    "normCategory": "Spray",
+    "name": "Freeze Fix Humidity-Resistant Hairspray",
+    "description": "Freeze Fix Humidity-Resistant Hairspray is a firm-hold, fast-drying hairspray designed to provide all-day support and aerial control for all hair types. It effectively combats humidity, reducing frizz by 76% for up to 24 hours*, while delivering supreme shine and anti-frizz smoothing control. This vegan, cruelty-free formula is also paraben-free, mineral oil-free, and colorant-free, making it suitable for color-treated hair. *Freeze Fix Hairspray vs. non-conditioning shampoo",
+    "image": "/images/biolage-professional-hair-spa-freeze-fix-spray.jpg",
+    "variants": [
+      {
+        "size": "10 oz.",
+        "basePrice": 14.35,
+        "listPrice": 22.96,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-color-last-conditioner-for-color-treated-hair",
+    "brand": "Biolage",
+    "category": "Conditioner",
+    "normCategory": "Conditioner",
+    "name": "Color Last Conditioner for Color-Treated Hair",
+    "description": "The Biolage Color Last Conditioner for Color-Treated Hair is a low-pH conditioner specifically formulated to maintain salon color while providing exceptional care for color-treated hair. Infused with a precise blend of soybean oil and stearic acid, this conditioner offers a micro-dosed color care concentrate that helps protect and preserve the depth and brilliance of your hair color. It not only conditions and detangles but also adds a lustrous shine, making your hair up to 35% shinier after just one use**. This conditioner is designed to prevent color fade for up to 4 weeks*, leaving your hair 13X smoother and twice as strong after a single application** . With its vegan formula and eco-friendly packaging made from 100% recycled plastic, it ensures both high performance and environmental responsibility. *Consumer test after application of Color Last Shampoo & Conditioner **Color Last Shampoo & Conditioner vs. non-conditioning shampoo",
+    "image": "/images/biolage-professional-hair-spa-color-last-conditioner-for-color-treated-hair.jpg",
+    "variants": [
+      {
+        "size": "1.7 oz.",
+        "basePrice": 3.33,
+        "salePriceAtSource": 1,
+        "listPrice": 5.33,
+        "available": true
+      },
+      {
+        "size": "13.5 oz.",
+        "basePrice": 13.33,
+        "listPrice": 21.33,
+        "available": true
+      },
+      {
+        "size": "16.9 (Refill)",
+        "basePrice": 12.3,
+        "listPrice": 19.68,
+        "available": true
+      },
+      {
+        "size": "1 gal.",
+        "basePrice": 47.15,
+        "listPrice": 75.44,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 23.06,
+        "salePriceAtSource": 18.45,
+        "listPrice": 36.9,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-bond-therapy-intensive-treatment",
+    "brand": "Biolage",
+    "category": "Treatment",
+    "normCategory": "Treatment",
+    "name": "Bond Therapy Intensive Treatment",
+    "description": "• Biolage Bond Therapy Intensive Treatment is a creamy pre-shampoo mask for overprocessed, damaged hair. • Infused with coconut oil and repairing agent citric acid, this treatment deeply conditions and builds bonds from the inside out, restoring hair strength.",
+    "image": "/images/biolage-bond-therapy-intensive-treatment.jpg",
+    "variants": [
+      {
+        "size": "5.1 oz.",
+        "basePrice": 14.35,
+        "salePriceAtSource": 4.3,
+        "listPrice": 22.96,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-smooth-proof-leave-in-cream",
+    "brand": "Biolage",
+    "category": "Leave-In",
+    "normCategory": "Leave-In",
+    "name": "Smooth Proof Leave-In Cream for Frizzy Hair",
+    "description": "Smooth Proof Leave-In Cream for Frizzy Hair is a nourishing, non-sticky cream specially designed to provide immediate frizz control and smoothness to unmanageable, frizz-prone hair. Infused with a micro-dosed concentrate of camellia oil and glycerin, this leave-in cream offers the perfect balance of moisture, manageability, and shine without weighing down the hair. It effectively detangles and controls static and flyaways, leaving hair looking and feeling ultra-smooth. Suitable for color-treated hair and recommended for those seeking humidity control and anti-frizz smoothness.",
+    "image": "/images/biolage-professional-hair-spa-smooth-proof-leave-in-cream.jpg",
+    "variants": [
+      {
+        "size": "6.8 oz.",
+        "basePrice": 13.84,
+        "listPrice": 22.14,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-smooth-proof-deep-treatment-pack",
+    "brand": "Biolage",
+    "category": "Treatment",
+    "normCategory": "Treatment",
+    "name": "SmoothProof Deep Treatment Pack",
+    "description": "A deep treatment mask for frizzy hair that helps control frizz and make hair more manageable.",
+    "image": "/images/biolage-smooth-proof-deep-treatment-pack.jpg",
+    "variants": [
+      {
+        "size": "3.4 oz.",
+        "basePrice": 8.71,
+        "salePriceAtSource": 5.66,
+        "listPrice": 13.94,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-strength-recovery-repairing-spray",
+    "brand": "Biolage",
+    "category": "Spray",
+    "normCategory": "Spray",
+    "name": "Strength Recovery Repairing Spray for Damaged Hair",
+    "description": "Strength Recovery Repairing Spray for Damaged Hair is a fortifying treatment designed to protect and strengthen weak, damaged strands. Micro-dosed with a concentrate of olive squalane and vegan proteins, this spray offers heat protection and acts as a protective layer against mechanical stress from styling and brushing. It locks in moisture, reduces breakage, and improves hair elasticity, leaving hair stronger, smoother, and softer. Suitable for color-treated hair, this vegan formula is free from parabens, mineral oil, and colorants, and comes in a bottle made with 94% recycled plastic.",
+    "image": "/images/biolage-professional-hair-spa-strength-recovery-repairing-spray.jpg",
+    "variants": [
+      {
+        "size": "1 oz.",
+        "basePrice": 4.1,
+        "listPrice": 6.56,
+        "available": true
+      },
+      {
+        "size": "13.5 oz.",
+        "basePrice": 19.48,
+        "listPrice": 31.17,
+        "available": true
+      },
+      {
+        "size": "8.5 oz.",
+        "basePrice": 13.84,
+        "listPrice": 22.14,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-all-in-one-multi-benefit-spray",
+    "brand": "Biolage",
+    "category": "Leave-In",
+    "normCategory": "Leave-In",
+    "name": "All-In-One Multi-Benefit Leave-In Spray",
+    "description": "Multi-benefit treatment spray for all hair types and hair needs.",
+    "image": "/images/biolage-all-in-one-multi-benefit-spray.jpg",
+    "variants": [
+      {
+        "size": "5.1 oz.",
+        "basePrice": 13.33,
+        "salePriceAtSource": 6.66,
+        "listPrice": 21.33,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-colorlast-purple-shampoo",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Color Last Purple Shampoo",
+    "description": "• Color Last Purple is a purple pigment depositing shampoo that neutralizes brass and unwanted warm tones while conditioning and protecting hair from breakage.",
+    "image": "/images/biolage-colorlast-purple-shampoo.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 12.3,
+        "salePriceAtSource": 3.69,
+        "listPrice": 19.68,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-hydra-source-deep-treatment-mask",
+    "brand": "Biolage",
+    "category": "Mask",
+    "normCategory": "Mask",
+    "name": "Hydra Source Deep Treatment Mask for Dry Hair",
+    "description": "Hydra Source Deep Treatment Mask for Dry Hair is a lightweight, weekly hair treatment designed to restore moisture and smoothness to dehydrated hair. Infused with a hydrating concentrate of micro-filtered aloe vera and fermented hyaluronic acid, this mask delivers intense hydration, leaving hair feeling softer, healthier, and more manageable. With regular use, it provides 5x more hydration and makes hair 14x smoother after just one application*. This vegan formula is free from parabens, mineral oil, and colorants, and is suitable for all hair densities and color-treated hair. *When using the system of Hydra Source Shampoo and Deep Treatment Pack vs. a non-conditioning shampoo.\"",
+    "image": "/images/biolage-professional-hair-spa-hydra-source-deep-treatment-mask.jpg",
+    "variants": [
+      {
+        "size": "16.9 oz.",
+        "basePrice": 22.55,
+        "listPrice": 36.08,
+        "available": true
+      },
+      {
+        "size": "3.4 oz.",
+        "basePrice": 9.23,
+        "listPrice": 14.77,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-curl-defining-elixir",
+    "brand": "Biolage",
+    "category": "Serum / Oil",
+    "normCategory": "Serum & Oil",
+    "name": "Curl Defining Elixir",
+    "description": "Curl Defining Elixir is a medium-hold texturizing gel designed to enhance and control curls while reducing frizz and adding shine. This alcohol-free formula provides long-lasting natural movement and moisture retention without stiffness or added weight. Suitable for curly and color-treated hair, it offers a vegan, cruelty-free solution with no animal-derived ingredients or byproducts. The packaging is made with 62% recycled plastic, excluding the cap, and it is paraben-free, mineral oil-free, and colorant-free.",
+    "image": "/images/biolage-professional-hair-spa-curl-defining-elixir.jpg",
+    "variants": [
+      {
+        "size": "5.1 oz.",
+        "basePrice": 14.35,
+        "listPrice": 22.96,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-full-rescue-shampoo-for-thin-hair",
+    "brand": "Biolage",
+    "category": "Shampoo",
+    "normCategory": "Shampoo",
+    "name": "Full Rescue Shampoo for Thin Hair",
+    "description": "Full Rescue Shampoo for Thin Hair is a fortifying shampoo expertly formulated to deliver instant fullness and resilience to thin, falling strands. Infused with a micro-dosed concentrate of steam-distilled rosemary oil and triple-purified niacinamide, this shampoo strengthens hair from root to tip, creating the appearance of fuller hair by camouflaging the scalp. It provides scalp protection to promote healthy-looking hair as it grows, offering +74% resistance to hair fall due to breakage from brushing when used with Full Rescue Conditioner and Serum compared to a non-conditioning shampoo. This vegan formula is free from parabens, mineral oil, silicone, and colorants, and is packaged in a bottle and cap made with 100% recycled plastic.",
+    "image": "/images/biolage-professional-hair-spa-full-rescue-shampoo-for-thin-hair.jpg",
+    "variants": [
+      {
+        "size": "13.5 oz.",
+        "basePrice": 15.38,
+        "listPrice": 24.61,
+        "available": true
+      },
+      {
+        "size": "1 ltr.",
+        "basePrice": 28.7,
+        "salePriceAtSource": 22.96,
+        "listPrice": 45.92,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-scalp-sync-purifying-scalp-concentrate",
+    "brand": "Biolage",
+    "category": "Styling",
+    "normCategory": "Styling",
+    "name": "Scalp Sync Purifying Concentrate for all Scalp Types",
+    "description": "Biolage Scalp Sync Purifying Concentrate for All Scalp Types is a prep-shampoo, rinse-off treatment designed to exfoliate and clarify the scalp. Formulated with a concentrate of a fermented tea blend and filtered glycolic acid, this gentle yet effective treatment removes buildup, excess oil, impurities, and dead skin after just one use. Suitable for all scalp types, including oily, sensitive, dry, or dandruff-prone scalps, as well as color-treated hair, it provides a soothing and hydrating effect that lasts up to 72 hours*. This vegan formula is free from sulfates, parabens, mineral oil, silicone, and colorants, and is approved by Cruelty Free International under the Leaping Bunny Programme. *consumer test after application of Purifying Scalp Concentrate, Calming Shampoo and Universal Conditioner",
+    "image": "/images/biolage-professional-hair-spa-scalp-sync-purifying-scalp-concentrate.jpg",
+    "variants": [
+      {
+        "size": "6.8 oz.",
+        "basePrice": 13.84,
+        "listPrice": 22.14,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-hydra-source-daily-leave-in-cream",
+    "brand": "Biolage",
+    "category": "Leave-In",
+    "normCategory": "Leave-In",
+    "name": "Hydra Source Daily Leave-In Cream for Dry Hair",
+    "description": "Hydra Source Daily Leave-In Cream for Dry Hair is a potent hydrating solution that instantly infuses moisture into dry hair. This leave-in cream is micro-dosed with a precisely calibrated hydrating concentrate of micro-filtered aloe vera and fermented hyaluronic acid, delivering the exact amount of hydration needed for smooth, sealed strands. It helps to condition and increases shine while repairing split ends and preventing breakage. This vegan formula is suitable for color-treated hair and comes in an eco-friendly tube made of 68.5% cardboard and 31.5% plastic.",
+    "image": "/images/biolage-professional-hair-spa-hydra-source-daily-leave-in-cream.jpg",
+    "variants": [
+      {
+        "size": "6.8 oz.",
+        "basePrice": 13.84,
+        "listPrice": 22.14,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-strength-recovery-deep-treatment-mask",
+    "brand": "Biolage",
+    "category": "Mask",
+    "normCategory": "Mask",
+    "name": "Strength Recovery Deep Treatment Mask",
+    "description": "The Strength Recovery Deep Treatment Pack by Biolage is an intensely conditioning mask designed to fortify and protect damaged hair. Micro-dosed with a concentrate of olive squalane and vegan proteins, this deep treatment pack provides optimal levels of moisture and protection, making hair stronger, smoother, and more nourished. Formulated to reduce breakage and strengthen strands, it offers a restorative solution for weak and damaged hair, leaving it 3x stronger after just one use*. This treatment is part of the Biolage Hair Spa routine, offering a vegan formula that is paraben-free, mineral oil-free, and colorant-free, and is approved by Cruelty Free International under the Leaping Bunny Programme. *Strength Recovery Shampoo and Deep Treatment Mask vs. non-conditioning shampoo.",
+    "image": "/images/biolage-professional-hair-spa-strength-recovery-deep-treatment-mask.jpg",
+    "variants": [
+      {
+        "size": "3.3 oz.",
+        "basePrice": 9.23,
+        "listPrice": 14.77,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-full-rescue-densifying-leave-in-spray",
+    "brand": "Biolage",
+    "category": "Leave-In",
+    "normCategory": "Leave-In",
+    "name": "Full Rescue Densifying Leave-In Spray",
+    "description": "Full Rescue Densifying Leave-In Spray for Thin Hair is a gel-like, polymer-infused formula designed to make hair look and feel instantly thicker without sacrificing softness and movement. Infused with a fortifying concentrate of steam-distilled rosemary oil and triple-purified niacinamide, this leave-in spray delivers precise density to your hair while controlling flyaways and detangling for ease of styling. With regular use, hair looks and feels fuller and silky soft after just one application*. *Consumer test after application of Full Rescue Shampoo, Conditioner, and Densifying Leave-In Spray.",
+    "image": "/images/biolage-professional-hair-spa-full-rescue-densifying-leave-in-spray.jpg",
+    "variants": [
+      {
+        "size": "8.5 oz.",
+        "basePrice": 18.45,
+        "listPrice": 29.52,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-full-rescue-invigorating-scalp-serum",
+    "brand": "Biolage",
+    "category": "Serum / Oil",
+    "normCategory": "Serum & Oil",
+    "name": "Full Rescue Invigorating Serum for Thinning Hair",
+    "description": "Full Rescue Serum for Thin Hair is a fortifying and balancing serum designed to support the health of your scalp and the strength of your strands. Enriched with a micro-dosed concentrate of steam-distilled rosemary oil and triple-purified niacinamide, this serum fortifies the hair from root to tip, balancing the scalp and promoting hair that looks and feels healthy as it grows. It offers +74% resistance to hair fall due to breakage* and helps to neutralize free radicals that can cause oxidative stress. *from brushing. Full Rescue Shampoo, Conditioner and Serum vs. non-conditioning shampoo",
+    "image": "/images/biolage-professional-hair-spa-full-rescue-invigorating-scalp-serum.jpg",
+    "variants": [
+      {
+        "size": "1.6 oz.",
+        "basePrice": 18.45,
+        "listPrice": 29.52,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-moisture-method-scalp-hair-serum",
+    "brand": "Biolage",
+    "category": "Serum / Oil",
+    "normCategory": "Serum & Oil",
+    "name": "Hydra Source Moisture Method Scalp & Hair Serum",
+    "description": "The Hydra Source Serum is a professional, ultra-lightweight, clean-touch serum designed to instantly transform dry hair. Formulated with hyaluronic acid, it targets both fine to thick dry hair and dry scalp, providing continuous hydration. This potent serum aims to replenish moisture, leaving strands soft, supple, and with flexible movement, while addressing moisture loss effectively.",
+    "image": "/images/biolage-professional-hair-spa-moisture-method-scalp-hair-serum.jpg",
+    "variants": [
+      {
+        "size": "3.04 oz.",
+        "basePrice": 20.5,
+        "listPrice": 32.8,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-full-rescue-restorative-mask",
+    "brand": "Biolage",
+    "category": "Mask",
+    "normCategory": "Mask",
+    "name": "Full Rescue Restorative Mask for Thin Hair",
+    "description": "Full Rescue Restorative Mask for Thin Hair is a revolutionary hair treatment designed to restore strength and smoothness to thin, fragile strands. Infused with a fortifying concentrate of steam-distilled rosemary oil and triple-purified niacinamide, this silicone-free mask delivers ultra-precise levels of strength and density while sealing and softening hair from root to tip. Unlike traditional masks that can weigh down thin hair, this lightweight formula hydrates and densifies simultaneously, leaving hair up to 15 times smoother and 71% more hydrated after just one use*. The vegan formula is free from parabens, mineral oil, and colorants, ensuring a gentle yet effective treatment for breaking or falling hair. *Full Rescue Mask vs. non-conditioning shampoo.",
+    "image": "/images/biolage-professional-hair-spa-full-rescue-restorative-mask.jpg",
+    "variants": [
+      {
+        "size": "16.9 oz.",
+        "basePrice": 27.68,
+        "listPrice": 44.29,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-ultra-hydra-source-deep-treatment-mask",
+    "brand": "Biolage",
+    "category": "Mask",
+    "normCategory": "Mask",
+    "name": "Ultra Hydra Source Deep Treatment Mask for Very Dry Hair",
+    "description": "\"Ultra Hydra Source Deep Treatment Mask is a deeply nourishing hair mask designed specifically for very dry, thick, or coarse hair. Infused with a moisturizing concentrate of cold-pressed Cupuaçu butter and filtered salicylic acid, this weekly treatment replenishes hair with intense hydration, leaving strands feeling supremely soft and touchable. The mask helps to reduce buildup and provides the precise amount of moisture needed, making hair up to 15X smoother and delivering 5X more moisture after just one use*. *Ultra Hydra Source Shampoo & Deep Treatment Pack vs. non-conditioning shampoo.\"",
+    "image": "/images/biolage-professional-hair-spa-ultra-hydra-source-deep-treatment-mask.jpg",
+    "variants": [
+      {
+        "size": "16.9 oz.",
+        "basePrice": 22.55,
+        "listPrice": 36.08,
+        "available": true
+      },
+      {
+        "size": "3.3 oz.",
+        "basePrice": 9.23,
+        "listPrice": 14.77,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "biolage-professional-hair-spa-color-last-acidic-milk-rinse",
+    "brand": "Biolage",
+    "category": "Styling",
+    "normCategory": "Styling",
+    "name": "Color Last Acidic Milk Rinse for Color-Treated Hair",
+    "description": "Biolage Color Last Acidic Milk Rinse for Color-Treated Hair is a professional-only treatment designed to enhance color vibrancy while rebalancing hair’s pH, smoothing, and softening. This luxurious rinse is infused with a precisely calibrated color care concentrate of coconut oil, which provides optimal protection and nourishment to preserve color and soften strands. The treatment visually seals the cuticle for optimal color vibrancy, offering 5x more vibrancy and making hair 6x smoother compared to a non-conditioning shampoo*. Formulated with a vegan formula and approved by Cruelty Free International under the Leaping Bunny Programme, this product is paraben-free and comes in a bottle made with 100% recycled plastic, excluding the cap. *Color Last Acidic pH Rinse vs. non-conditioning shampoo",
+    "image": "/images/biolage-professional-hair-spa-color-last-acidic-milk-rinse.jpg",
+    "variants": [
+      {
+        "size": "16.9 oz.",
+        "basePrice": 19.48,
+        "listPrice": 31.17,
+        "available": true
+      }
+    ]
+  },
+  {
     "id": "hempz-beauty-actives-mini-brazilian-berry-body-moisturizer",
     "brand": "Hempz",
     "category": "Body Moisturizer / Lotion",
