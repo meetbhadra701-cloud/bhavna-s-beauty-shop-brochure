@@ -7113,5 +7113,79 @@
         "available": true
       }
     ]
+  },
+  {
+    "id": "dermalogica-dynamic-skin-recovery-spf-50",
+    "brand": "Dermalogica",
+    "category": "Sunscreen",
+    "normCategory": "Sunscreen",
+    "name": "PRO Dynamic Skin Recovery SPF 50",
+    "description": "A 3-in-1 daily moisturizer that visibly firms, hydrates skin and protects with Broad Spectrum SPF50.",
+    "image": "/images/dermalogica-dynamic-skin-recovery-spf-50.jpg",
+    "variants": [
+      {
+        "size": "1.7 oz.",
+        "basePrice": 69,
+        "listPrice": 110.4,
+        "available": true
+      },
+      {
+        "size": "4 oz.",
+        "basePrice": 87.01,
+        "listPrice": 139.22,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "dermalogica-porescreen-spf-40",
+    "brand": "Dermalogica",
+    "category": "Sunscreen",
+    "normCategory": "Sunscreen",
+    "name": "PoreScreen SPF 40",
+    "description": "Multitasking sunscreen delivers SPF 40 protection, while supporting healthy-looking pores, minimizing their appearance with a blurring, primer-like effect, and enhancing skin tone with a hint of tint for radiant skin.",
+    "image": "/images/dermalogica-porescreen-spf-40.jpg",
+    "variants": [
+      {
+        "size": "1 oz.",
+        "basePrice": 45.21,
+        "listPrice": 72.34,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "dermalogica-biolumin-c-heat-aging-protector",
+    "brand": "Dermalogica",
+    "category": "Sunscreen",
+    "normCategory": "Sunscreen",
+    "name": "Biolumin-C Heat Aging Protector SPF50",
+    "description": "Daily moisturizer with SPF 50 helps defend against signs of skin aging from UVA/UVB rays. Formulated with ultra-stable Vitamin C and ThermaRadiance Complex to brighten and help shield skin from free radicals.",
+    "image": "/images/dermalogica-biolumin-c-heat-aging-protector.jpg",
+    "variants": [
+      {
+        "size": "1.7 oz.",
+        "basePrice": 62.65,
+        "listPrice": 100.24,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "dermalogica-powerbright-moisturizer",
+    "brand": "Dermalogica",
+    "category": "Sunscreen",
+    "normCategory": "Sunscreen",
+    "name": "PowerBright Moisturizer SPF50",
+    "description": "A daily SPF moisturizer that helps shield against dark spots and combat oxidative stress caused by pollution.",
+    "image": "/images/dermalogica-powerbright-moisturizer.jpg",
+    "variants": [
+      {
+        "size": "1.7 oz.",
+        "basePrice": 69,
+        "listPrice": 110.4,
+        "available": true
+      }
+    ]
   }
 ]

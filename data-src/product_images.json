@@ -1984,5 +1984,29 @@
   "path": "/dermalogica-invisible-spf.html",
   "name": "Dermalogica Invisible Physical Defense Sunscreen SPF 30",
   "imageUrl": ""
+ },
+ {
+  "brand": "Dermalogica",
+  "path": "/dermalogica-dynamic-skin-recovery-spf-50.html",
+  "name": "Dermalogica PRO Dynamic Skin Recovery SPF 50",
+  "imageUrl": ""
+ },
+ {
+  "brand": "Dermalogica",
+  "path": "/dermalogica-porescreen-spf-40.html",
+  "name": "Dermalogica PoreScreen SPF 40",
+  "imageUrl": ""
+ },
+ {
+  "brand": "Dermalogica",
+  "path": "/dermalogica-biolumin-c-heat-aging-protector.html",
+  "name": "Dermalogica Biolumin-C Heat Aging Protector SPF50",
+  "imageUrl": ""
+ },
+ {
+  "brand": "Dermalogica",
+  "path": "/dermalogica-powerbright-moisturizer.html",
+  "name": "Dermalogica PowerBright Moisturizer SPF50",
+  "imageUrl": ""
  }
 ]
