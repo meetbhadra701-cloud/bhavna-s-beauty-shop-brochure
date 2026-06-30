@@ -121,6 +121,8 @@ const BRANDS = [
   ["Olaplex", "olaplex.csv"],
   ["Biolage", "biolage.csv"],
   ["Hempz", "hempz.csv"],
+  ["Kryolan", "kryolan.csv"],
+  ["Dermalogica", "dermalogica.csv"],
 ];
 
 // non-hair-care items that were filtered out of the per-brand catalogs
